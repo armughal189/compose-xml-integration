@@ -1,0 +1,9 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+  <SwitchPreference
+    app:title="Show Notifications" />
+  <SwitchPreference
+    app:title="Check for Updates on Startup" />
+  <SwitchPreference
+    app:title="Use Jetpack Compose"
+    app:defaultValue="true" />
+</PreferenceScreen>
